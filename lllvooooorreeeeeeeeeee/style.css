@@ -1,0 +1,67 @@
+:root{
+	--bg: #f5f7fb;
+	--card: #ffffff;
+	--text: #0f1724;
+	--muted: #51607a;
+	--accent: #ff6b6b;
+	--radius: 12px;
+	--shadow: 0 8px 30px rgba(15,23,36,0.08);
+	--glass: rgba(15,23,36,0.04);
+	--mono: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+	margin:0;
+	font-family:var(--mono);
+	background:linear-gradient(180deg,#f7f9fc,var(--bg));
+	color:var(--text);
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	padding:24px;
+}
+
+.card{
+	width:100%;
+	max-width:520px;
+	background:var(--card);
+	border-radius:16px;
+	padding:28px;
+	box-shadow:var(--shadow);
+	border:1px solid var(--glass);
+	text-align:center;
+}
+
+h1{font-size:20px;margin:0 0 6px;font-weight:700}
+.subtitle{margin:0 0 16px;color:var(--muted);font-size:13px}
+
+.message{
+	min-height:72px;
+	border-radius:10px;
+	background:linear-gradient(180deg, #fff, #fbfdff);
+	box-shadow:inset 0 1px 0 rgba(0,0,0,0.02);
+	padding:14px 16px;
+	margin-bottom:16px;
+	display:flex;align-items:center;justify-content:center;
+	font-size:16px;color:#0b1220
+}
+
+.controls{display:flex;gap:10px;align-items:center;justify-content:center;margin-bottom:12px}
+.btn{padding:10px 14px;border-radius:10px;border:none;cursor:pointer;font-weight:600}
+.btn.primary{background:linear-gradient(90deg,var(--accent),#ff8f8f);color:#fff;box-shadow:0 8px 24px rgba(255,107,107,0.12)}
+.btn.emoji{background:transparent;border:1px solid var(--glass);font-size:16px;padding:8px 10px;line-height:1}
+.message, .btn.emoji {
+	/* ensure emoji fonts are available as fallback */
+	font-family: -apple-system, 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', 'Segoe UI', Roboto, Arial, sans-serif;
+}
+.age{background:#111;padding:6px 8px;border-radius:8px;color:#fff;font-weight:700;margin-left:6px;font-size:13px}
+
+.foot{color:var(--muted);font-size:13px}
+
+@media (max-width:520px){
+	.card{padding:18px}
+	.message{min-height:64px;font-size:15px}
+	.controls{flex-direction:row;gap:8px}
+}
